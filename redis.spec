@@ -1,7 +1,7 @@
 #define beta rc1
 
 Name:		redis
-Version:	8.12.0
+Version:	8.12.1
 Release:	1
 Summary:	A persistent key-value database
 Group:		Databases
